@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@layer base {
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #1f2937;
+  }
+  
+  .dark {
+    --bg-color: #0f172a;
+    --text-color: #f3f4f6;
+  }
+  
+  html {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  body {
+    @apply min-h-screen;
+  }
+}
